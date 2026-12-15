@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Musthafa X — Graphic Designer, Photo Editor &amp; Creative Visual Artist</title>
+  <meta name="description" content="Personal portfolio of Muhammed Musthafa (Musthafa X), a Graphic Designer, Photo Editor, and Creative Visual Artist based in Kerala, India. Turning Creative Ideas Into Visual Experiences." />
+  <meta name="theme-color" content="#090A09" />
+
+  <!-- Fonts: Expressive Display + Editorial Serif + Clean Geometric Sans + Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle Film Grain & Editorial Grid Backdrop -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="editorial-grid-lines" aria-hidden="true">
+    <span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- Glassmorphic Floating Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Primary Navigation">
+      <a href="#top" class="brand-lockup" aria-label="Musthafa X Home">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M18 3C20.2 10.2 25.8 15.8 33 18C25.8 20.2 20.2 25.8 18 33C15.8 25.8 10.2 20.2 3 18C10.2 15.8 15.8 10.2 18 3Z" fill="currentColor" />
+            <circle cx="18" cy="18" r="3.2" fill="#090A09" />
+          </svg>
+        </span>
+        <span class="brand-name">Musthafa <em>X</em></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#featured" class="nav-link">Featured</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+      </ul>
+
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <span class="mono-label">Navigation</span>
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="mobile-nav-link">01 / About Me</a></li>
+        <li><a href="#skills" class="mobile-nav-link">02 / Skills &amp; Interests</a></li>
+        <li><a href="#projects" class="mobile-nav-link">03 / Creative Projects</a></li>
+        <li><a href="#featured" class="mobile-nav-link">04 / Featured Work</a></li>
+        <li><a href="#contact" class="mobile-nav-link">05 / Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-meta">
+        <p>Muhammed Musthafa</p>
+        <span>Kerala, India</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section class="hero section" id="hero">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="ambient-orb orb-sage"></div>
+        <div class="ambient-orb orb-blush"></div>
+        <div class="ambient-watermark">MUSTHAFA X</div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow reveal-up" style="--delay: 0.05s">
+            <span class="status-dot"></span>
+            <span class="mono-label">Muhammed Musthafa &bull; Kerala, India</span>
+          </div>
+
+          <h1 class="hero-title reveal-up" style="--delay: 0.14s">
+            Turning Creative Ideas Into <span class="serif-italic">Visual Experiences.</span>
+          </h1>
+
+          <p class="hero-subtitle reveal-up" style="--delay: 0.24s">
+            Graphic Designer <span>|</span> Photo Editor <span>|</span> Creative Visual Artist
+          </p>
+
+          <p class="hero-intro reveal-up" style="--delay: 0.32s">
+            Crafting atmospheric photo manipulations, cinematic colour grading, high-impact sports posters, and AI-assisted visual narratives that balance dark minimalism with expressive editorial craft.
+          </p>
+
+          <div class="hero-actions reveal-up" style="--delay: 0.42s">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Work</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-socials reveal-up" style="--delay: 0.52s" aria-label="Social Media Links">
+            <span class="mono-label">Connect</span>
+            <div class="social-pill-group">
+              <a href="https://instagram.com/musthafax.visuals" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram" title="Instagram (Placeholder)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+                  <circle cx="12" cy="12" r="4.2" />
+                  <circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a href="#projects" class="social-icon-btn" aria-label="Creative Portfolio Archive" title="Portfolio Showcase">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2.5" />
+                  <path d="M3 15l5.5-5 4 4 3.5-3 5 4.5" />
+                  <circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="WhatsApp" title="WhatsApp (Placeholder)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.5 11.8A8.5 8.5 0 0 1 7.8 19.2L3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 20.5 11.8Z" />
+                  <path d="M9.4 9.2c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.5-.1.7l-.4.5c.6 1 1.4 1.8 2.4 2.4l.5-.4c.2-.2.5-.2.7-.1l1.6.7c.3.1.4.3.4.5v.5c0 .3 0 .5-.4.7-.5.3-1.4.5-2.6 0-1.4-.6-2.9-1.8-4.1-3-.9-1-1.9-2.4-2.1-3.6-.1-.8.1-1.5.7-2Z" />
+                </svg>
+              </a>
+              <a href="#contact" class="social-icon-btn" aria-label="Email Contact" title="Send Email">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                  <path d="M4 6.5 12 13l8-6.5" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Portrait Composition (Reference-inspired tilted editorial stage + glass badges) -->
+        <div class="hero-visual reveal-up" style="--delay: 0.26s">
+          <div class="portrait-stage">
+            <div class="portrait-backdrop-card" aria-hidden="true"></div>
+
+            <figure class="portrait-frame" data-tilt>
+              <img src="assets/images/musthafa-dp-studio.png" alt="Portrait of Muhammed Musthafa (Musthafa X), Graphic Designer and Creative Visual Artist" class="portrait-img" loading="eager" />
+              <div class="portrait-vignette" aria-hidden="true"></div>
+              <figcaption class="portrait-caption glass-card">
+                <div>
+                  <span class="mono-label">Artist Profile</span>
+                  <strong>Muhammed Musthafa</strong>
+                </div>
+                <span class="caption-badge">MX&deg;26</span>
+              </figcaption>
+            </figure>
+
+            <!-- Floating Reference-Inspired Botanical/Star Seal & Tag -->
+            <div class="floating-seal" aria-hidden="true">
+              <svg viewBox="0 0 80 80" fill="none">
+                <path d="M40 8C44.5 24 56 35.5 72 40C56 44.5 44.5 56 40 72C35.5 56 24 44.5 8 40C24 35.5 35.5 24 40 8Z" fill="var(--accent-sage)" fill-opacity="0.18" stroke="var(--accent-sage)" stroke-width="1.2" />
+                <circle cx="40" cy="40" r="6" fill="var(--accent-blush)" />
+              </svg>
+            </div>
+
+            <div class="floating-spec glass-card">
+              <span class="spec-dot"></span>
+              <div>
+                <span class="mono-label">Creative Focus</span>
+                <p>Poster Craft &bull; Cinematic Edits &bull; AI Art</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reference-Inspired 3-Column Brand Specimen Strip -->
+      <div class="container">
+        <div class="specimen-strip reveal-up" style="--delay: 0.4s">
+          <article class="specimen-tile tile-sage">
+            <div class="specimen-top">
+              <span class="mono-label">01 / Identity</span>
+              <span class="specimen-star" aria-hidden="true">&#10022;</span>
+            </div>
+            <div class="specimen-mark">Musthafa <em>X</em></div>
+            <p class="specimen-note">Muhammed Musthafa &mdash; Visual creator rooted in Kerala, India.</p>
+          </article>
+
+          <article class="specimen-tile tile-blush">
+            <div class="specimen-top">
+              <span class="mono-label">02 / Aesthetic</span>
+              <span class="specimen-star" aria-hidden="true">&#10022;</span>
+            </div>
+            <div class="specimen-mark specimen-serif">Dark Cinematic</div>
+            <p class="specimen-note">Charcoal depth, sculpted rim lighting &amp; balanced negative space.</p>
+          </article>
+
+          <article class="specimen-tile tile-charcoal">
+            <div class="specimen-top">
+              <span class="mono-label">03 / Monogram</span>
+              <span class="specimen-star" aria-hidden="true">&#10022;</span>
+            </div>
+            <div class="specimen-mark specimen-monogram">mx</div>
+            <p class="specimen-note">Graphic design, Lightroom grading, poster art &amp; AI exploration.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT ME ("CONCEPT & CREATIVE VISION" - Reference Split)
+         ========================================================= -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="mono-label">01 &mdash; Concept &amp; Story</span>
+          <h2 class="section-title">About <span class="serif-italic">Musthafa X</span></h2>
+        </div>
+
+        <div class="about-editorial-grid">
+          <!-- Left Visual / Specimen Column -->
+          <div class="about-left reveal-up">
+            <div class="concept-display-card">
+              <div class="concept-display-word">Concept</div>
+              <div class="concept-meta-list">
+                <div class="meta-row">
+                  <span class="mono-label">Full Name</span>
+                  <span>Muhammed Musthafa</span>
+                </div>
+                <div class="meta-row">
+                  <span class="mono-label">Creative Alias</span>
+                  <span>Musthafa X</span>
+                </div>
+                <div class="meta-row">
+                  <span class="mono-label">Location</span>
+                  <span>Kerala, India</span>
+                </div>
+                <div class="meta-row">
+                  <span class="mono-label">Primary Interests</span>
+                  <span>Graphic Design, Photo Editing, AI Image Creation, Poster Design &amp; Cinematic Visuals</span>
+                </div>
+              </div>
+              <div class="palette-swatches" aria-label="Portfolio Accent Palette">
+                <span class="swatch-label mono-label">Palette</span>
+                <div class="swatches">
+                  <span class="swatch" style="--c: #090A09" title="Obsidian"></span>
+                  <span class="swatch" style="--c: #171A17" title="Charcoal"></span>
+                  <span class="swatch" style="--c: #A5BA7A" title="Editorial Sage"></span>
+                  <span class="swatch" style="--c: #DFC2CA" title="Muted Rose"></span>
+                  <span class="swatch" style="--c: #F3EFEA" title="Alabaster"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Editorial Copy Column (Inspired by Reference's 2-column Concept Copy) -->
+          <div class="about-right reveal-up" style="--delay: 0.12s">
+            <p class="about-lead">
+              I am <strong>Muhammed Musthafa</strong>, known creatively as <strong>Musthafa X</strong> &mdash; a visual enthusiast from Kerala, India, driven by the art of shaping light, composition, and typography into memorable visual stories.
+            </p>
+
+            <div class="about-columns">
+              <div class="about-col">
+                <h3>Visual Storytelling &amp; Photo Manipulation</h3>
+                <p>
+                  Every frame holds an unspoken mood. Through precision photo editing, atmospheric Lightroom colour grading, and surreal double-exposure manipulation, I transform ordinary photographs into cinematic scenes layered with depth and emotion.
+                </p>
+              </div>
+              <div class="about-col">
+                <h3>Poster Design &amp; AI-Powered Creativity</h3>
+                <p>
+                  From high-energy football matchday and World Cup posters to minimal social media layouts and generative AI visual experiments, I blend structured graphic design principles with modern digital tools to craft bold, contemporary imagery.
+                </p>
+              </div>
+            </div>
+
+            <div class="about-quote glass-card">
+              <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+              <p>Design is not just how a visual looks on screen &mdash; it is the quiet atmosphere that stays with the viewer long after.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS & CREATIVE INTERESTS (10 Visual Skill Cards)
+         ========================================================= -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header split-header reveal-up">
+          <div>
+            <span class="mono-label">02 &mdash; Creative Disciplines</span>
+            <h2 class="section-title">Skills &amp; <span class="serif-italic">Creative Interests</span></h2>
+          </div>
+          <p class="section-desc">
+            Core creative practices spanning editorial graphic design, tonal grading, sports poster composition, and AI-assisted visual exploration.
+          </p>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Card 1 -->
+          <article class="skill-card reveal-up" data-spotlight>
+            <div class="skill-card-head">
+              <span class="mono-label">01</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+              </span>
+            </div>
+            <h3>Graphic Design</h3>
+            <p>Clean visual hierarchy, brand marks, poster systems, and contemporary layout craft.</p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="skill-card reveal-up" data-spotlight>
+            <div class="skill-card-head">
+              <span class="mono-label">02</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 15l-4.5-4.5L9 18"/></svg>
+              </span>
+            </div>
+            <h3>Photo Editing</h3>
+            <p>Precision retouching, tonal balance, skin texture preservation, and atmospheric cleanup.</p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="skill-card reveal-up" data-spotlight>
+            <div class="skill-card-head">
+              <span class="mono-label">03</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17M6.5 6.5l11 11"/></svg>
+              </span>
+            </div>
+            <h3>Lightroom Colour Grading</h3>
+            <p>Bespoke film-inspired LUTs, moody split-toning, charcoal shadows, and rich colour harmony.</p>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="skill-card reveal-up" data-spotlight>
+            <div class="skill-card-head">
+              <span class="mono-label">04</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M7 5.5v13M17 5.5v13"/></svg>
+              </span>
+            </div>
+            <h3>Cinematic Photo Editing</h3>
+            <p>Anamorphic mood, dramatic lighting contrast, subtle halation, and filmic depth of field.</p>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="skill-card reveal-up" data-spotlight>
+            <div class="skill-card-head">
+              <span class="mono-label">05</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"/></svg>
+              </span>
+            </div>
+            <h3>AI Image Generation</h3>
+            <p>Prompt direction, surreal concept art synthesis, and hybrid AI-plus-Photoshop workflows.</p>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="skill-card reveal-up" data-spotlight>
+            <div class="skill-card-head">
+              <span class="mono-label">06</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7l3.5 2.5-1.3 4.2h-4.4L8.5 9.5 12 7z"/><path d="M12 3v4M20.5 9.5l-5 0M17.3 19.2l-3.1-5.5M6.7 19.2l3.1-5.5M3.5 9.5l5 0"/></svg>
+              </span>
+            </div>
+            <h3>Football Poster Design</h3>
+            <p>High-impact matchday visuals, national team tributes, stadium lighting, and kinetic energy.</p>
+          </article>
+
+          <!-- Card 7 -->
+          <article class="skill-card reveal-up" data-spotlight>
+            <div class="skill-card-head">
+              <span class="mono-label">07</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="3" width="14" height="18" rx="2.2"/><path d="M9 7h6M9 11h6M9 15h4"/></svg>
+              </span>
+            </div>
+            <h3>Social Media Poster Design</h3>
+            <p>Scroll-stopping square and story compositions built for modern digital feeds.</p>
+          </article>
+
+          <!-- Card 8 -->
+          <article class="skill-card reveal-up" data-spotlight>
+            <div class="skill-card-head">
+              <span class="mono-label">08</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9.5" cy="10.5" r="5.5"/><circle cx="14.5" cy="13.5" r="5.5"/></svg>
+              </span>
+            </div>
+            <h3>Creative Photo Manipulation</h3>
+            <p>Seamless multi-layer compositing, double exposure blending, and imaginative lighting matches.</p>
+          </article>
+
+          <!-- Card 9 -->
+          <article class="skill-card reveal-up" data-spotlight>
+            <div class="skill-card-head">
+              <span class="mono-label">09</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6h16M12 6v13M8 19h8"/></svg>
+              </span>
+            </div>
+            <h3>Typography &amp; Layout Design</h3>
+            <p>Expressive display pairings, Swiss-inspired grid balance, and editorial whitespace.</p>
+          </article>
+
+          <!-- Card 10 -->
+          <article class="skill-card reveal-up" data-spotlight>
+            <div class="skill-card-head">
+              <span class="mono-label">10</span>
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="2.8"/></svg>
+              </span>
+            </div>
+            <h3>Visual Storytelling</h3>
+            <p>Shaping cohesive narratives across frames so every design feels intentional and memorable.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MY CREATIVE PROJECTS (9 Categories + Interactive Filter + Lightbox)
+         ========================================================= -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header split-header reveal-up">
+          <div>
+            <span class="mono-label">03 &mdash; Curated Archive</span>
+            <h2 class="section-title">My Creative <span class="serif-italic">Projects</span></h2>
+          </div>
+          <p class="section-desc">
+            Selected visual studies and poster concepts across nine creative categories. Select any category to filter or click any piece to inspect full screen.
+          </p>
+        </div>
+
+        <!-- Category Filter Bar (All + 9 Required Categories) -->
+        <div class="filter-bar reveal-up" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">All Works</button>
+          <button class="filter-btn" type="button" data-filter="cinematic-edits" role="tab" aria-selected="false">Cinematic Photo Edits</button>
+          <button class="filter-btn" type="button" data-filter="dark-portraits" role="tab" aria-selected="false">Dark Classy Portrait Edits</button>
+          <button class="filter-btn" type="button" data-filter="world-cup" role="tab" aria-selected="false">Football World Cup Posters</button>
+          <button class="filter-btn" type="button" data-filter="football-nations" role="tab" aria-selected="false">Brazil, Portugal &amp; Argentina Football Designs</button>
+          <button class="filter-btn" type="button" data-filter="double-exposure" role="tab" aria-selected="false">Double Exposure Posters</button>
+          <button class="filter-btn" type="button" data-filter="instagram-dp" role="tab" aria-selected="false">Instagram DP Designs</button>
+          <button class="filter-btn" type="button" data-filter="ai-projects" role="tab" aria-selected="false">Creative AI Image Projects</button>
+          <button class="filter-btn" type="button" data-filter="architectural-edits" role="tab" aria-selected="false">Architectural Cinematic Edits</button>
+          <button class="filter-btn" type="button" data-filter="social-posters" role="tab" aria-selected="false">Social Media Posters</button>
+        </div>
+
+        <!-- Reference-Inspired 3-Column Editorial Gallery Grid -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- 1. Cinematic Photo Edits -->
+          <article class="project-card reveal-up" data-category="cinematic-edits" data-title="After Rain — Nocturnal Street Study" data-cat-label="Cinematic Photo Edits" data-desc="Moody rain-soaked twilight colour grade pairing deep charcoal shadows with warm amber reflections and anamorphic halation." data-tools="Lightroom Colour Grading · Cinematic Retouch" data-img="assets/images/cat-cinematic.jpg">
+            <div class="project-media">
+              <img src="assets/images/cat-cinematic.jpg" alt="Cinematic Photo Edits — Nocturnal Rain Street Artwork" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-badge">01 / Cinematic Photo Edits</span>
+                <span class="project-zoom">Inspect Visual &#8599;</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-label">Cinematic Photo Edits</span>
+                <span class="mono-label">Placeholder Study</span>
+              </div>
+              <h3>After Rain &mdash; Nocturnal Street Study</h3>
+            </div>
+          </article>
+
+          <!-- 2. Dark Classy Portrait Edits -->
+          <article class="project-card reveal-up" data-category="dark-portraits" data-title="Obsidian Silhouette — Low-Key Portrait" data-cat-label="Dark Classy Portrait Edits" data-desc="Chiaroscuro portrait manipulation sculpting razor-sharp rim light against velvety matte charcoal tones." data-tools="Photo Editing · Dodge &amp; Burn · Tonal Contrast" data-img="assets/images/cat-portrait.jpg">
+            <div class="project-media">
+              <img src="assets/images/cat-portrait.jpg" alt="Dark Classy Portrait Edits — Low-Key Studio Silhouette" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-badge">02 / Dark Classy Portrait Edits</span>
+                <span class="project-zoom">Inspect Visual &#8599;</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-label">Dark Classy Portrait Edits</span>
+                <span class="mono-label">Placeholder Study</span>
+              </div>
+              <h3>Obsidian Silhouette &mdash; Low-Key Portrait</h3>
+            </div>
+          </article>
+
+          <!-- 3. Football World Cup Posters -->
+          <article class="project-card reveal-up" data-category="world-cup" data-title="Midnight Arena — World Cup Tribute" data-cat-label="Football World Cup Posters" data-desc="High-contrast championship poster artwork built with dramatic stadium floodlights, golden atmospheric dust, and bold scale." data-tools="Football Poster Design · Photo Manipulation" data-img="assets/images/cat-worldcup.svg">
+            <div class="project-media">
+              <img src="assets/images/cat-worldcup.svg" alt="Football World Cup Posters — Championship Stadium Artwork" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-badge">03 / Football World Cup Posters</span>
+                <span class="project-zoom">Inspect Visual &#8599;</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-label">Football World Cup Posters</span>
+                <span class="mono-label">Placeholder Study</span>
+              </div>
+              <h3>Midnight Arena &mdash; World Cup Tribute</h3>
+            </div>
+          </article>
+
+          <!-- 4. Brazil, Portugal & Argentina Football Designs -->
+          <article class="project-card reveal-up" data-category="football-nations" data-title="Three Nations — Kinetic Matchday Series" data-cat-label="Brazil, Portugal &amp; Argentina Football Designs" data-desc="Dynamic tribute exploring emerald, crimson, and sky-blue motion ribbons around an atmospheric backlit striker silhouette." data-tools="Sports Poster Design · Motion Compositing" data-img="assets/images/cat-football-nations.jpg">
+            <div class="project-media">
+              <img src="assets/images/cat-football-nations.jpg" alt="Brazil, Portugal and Argentina Football Designs Artwork" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-badge">04 / National Football Series</span>
+                <span class="project-zoom">Inspect Visual &#8599;</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-label">Brazil, Portugal &amp; Argentina Football Designs</span>
+                <span class="mono-label">Placeholder Study</span>
+              </div>
+              <h3>Three Nations &mdash; Kinetic Matchday Series</h3>
+            </div>
+          </article>
+
+          <!-- 5. Double Exposure Posters -->
+          <article class="project-card reveal-up" data-category="double-exposure" data-title="Tropical Echoes — Double Exposure" data-cat-label="Double Exposure Posters" data-desc="Layered silhouette blending misty Kerala palms and twilight sunbeams inside a minimalist profile frame." data-tools="Creative Photo Manipulation · Blend Modes" data-img="assets/images/cat-double-exposure.jpg">
+            <div class="project-media">
+              <img src="assets/images/cat-double-exposure.jpg" alt="Double Exposure Posters — Tropical Twilight Silhouette" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-badge">05 / Double Exposure Posters</span>
+                <span class="project-zoom">Inspect Visual &#8599;</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-label">Double Exposure Posters</span>
+                <span class="mono-label">Placeholder Study</span>
+              </div>
+              <h3>Tropical Echoes &mdash; Double Exposure</h3>
+            </div>
+          </article>
+
+          <!-- 6. Instagram DP Designs -->
+          <article class="project-card reveal-up" data-category="instagram-dp" data-title="Halo Identity — Signature Avatar Craft" data-cat-label="Instagram DP Designs" data-desc="Dark-mode profile identity framing monochrome portraiture inside subtle sage and rose geometric glow rings." data-tools="Graphic Design · Lighting Effects · Typography" data-img="assets/images/cat-instagram-dp.svg">
+            <div class="project-media">
+              <img src="assets/images/cat-instagram-dp.svg" alt="Instagram DP Designs — Glowing Geometric Avatar Frame" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-badge">06 / Instagram DP Designs</span>
+                <span class="project-zoom">Inspect Visual &#8599;</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-label">Instagram DP Designs</span>
+                <span class="mono-label">Placeholder Study</span>
+              </div>
+              <h3>Halo Identity &mdash; Signature Avatar Craft</h3>
+            </div>
+          </article>
+
+          <!-- 7. Creative AI Image Projects -->
+          <article class="project-card reveal-up" data-category="ai-projects" data-title="Monolith &amp; Mist — AI Concept World" data-cat-label="Creative AI Image Projects" data-desc="Surreal generative concept render combining obsidian glass geometry and organic botanical silhouettes over still water." data-tools="AI Image Generation · Post-Grade Retouch" data-img="assets/images/cat-ai-creative.svg">
+            <div class="project-media">
+              <img src="assets/images/cat-ai-creative.svg" alt="Creative AI Image Projects — Surreal Obsidian Monolith" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-badge">07 / Creative AI Image Projects</span>
+                <span class="project-zoom">Inspect Visual &#8599;</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-label">Creative AI Image Projects</span>
+                <span class="mono-label">Placeholder Study</span>
+              </div>
+              <h3>Monolith &amp; Mist &mdash; AI Concept World</h3>
+            </div>
+          </article>
+
+          <!-- 8. Architectural Cinematic Edits -->
+          <article class="project-card reveal-up" data-category="architectural-edits" data-title="Concrete Solitude — Blue Hour Study" data-cat-label="Architectural Cinematic Edits" data-desc="Brutalist concrete planes sculpted with volumetric dusk light beams, sharp geometric shadows, and muted olive-slate grading." data-tools="Architectural Grading · Light Sculpting" data-img="assets/images/cat-architecture.svg">
+            <div class="project-media">
+              <img src="assets/images/cat-architecture.svg" alt="Architectural Cinematic Edits — Brutalist Concrete Light Study" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-badge">08 / Architectural Cinematic Edits</span>
+                <span class="project-zoom">Inspect Visual &#8599;</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-label">Architectural Cinematic Edits</span>
+                <span class="mono-label">Placeholder Study</span>
+              </div>
+              <h3>Concrete Solitude &mdash; Blue Hour Study</h3>
+            </div>
+          </article>
+
+          <!-- 9. Social Media Posters -->
+          <article class="project-card reveal-up" data-category="social-posters" data-title="Editorial Specimen — Social Poster Grid" data-cat-label="Social Media Posters" data-desc="Modern tactile social layout fusing matte charcoal paper textures with sage and dusty-rose graphic geometry." data-tools="Social Media Poster Design · Layout Grid" data-img="assets/images/cat-social-poster.jpg">
+            <div class="project-media">
+              <img src="assets/images/cat-social-poster.jpg" alt="Social Media Posters — Minimal Editorial Graphic Composition" loading="lazy" />
+              <div class="project-overlay">
+                <span class="project-badge">09 / Social Media Posters</span>
+                <span class="project-zoom">Inspect Visual &#8599;</span>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-label">Social Media Posters</span>
+                <span class="mono-label">Placeholder Study</span>
+              </div>
+              <h3>Editorial Specimen &mdash; Social Poster Grid</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FEATURED PROJECT SECTION
+         ========================================================= -->
+    <section class="featured section" id="featured">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="mono-label">04 &mdash; Spotlight Showcase</span>
+          <h2 class="section-title">Featured <span class="serif-italic">Project</span></h2>
+        </div>
+
+        <div class="featured-showcase reveal-up">
+          <div class="featured-media">
+            <img src="assets/images/featured-project.jpg" alt="Monsoon Noir &amp; Architectural Solitude — Featured Visual Project by Musthafa X" loading="lazy" />
+            <div class="featured-scrim" aria-hidden="true"></div>
+            <div class="featured-float-tag glass-card">
+              <span class="mono-label">Edition 01</span>
+              <span>Cinematic Direction &amp; Grading</span>
+            </div>
+          </div>
+
+          <div class="featured-body">
+            <div class="featured-tags">
+              <span class="tag-pill">Cinematic Visuals</span>
+              <span class="tag-pill">Lightroom Colour Grading</span>
+              <span class="tag-pill">Visual Storytelling</span>
+            </div>
+
+            <h3 class="featured-title">Monsoon Noir &amp; Architectural Solitude</h3>
+            <p class="featured-desc">
+              An atmospheric visual study exploring stillness where brutalist concrete geometry meets mist-covered basalt waters. Crafted to balance deep obsidian shadows with subtle sage and champagne atmospheric light shafts for a quiet, cinema-grade emotional tone.
+            </p>
+
+            <div class="featured-actions">
+              <button class="btn btn-primary" id="open-featured-modal" type="button">
+                <span>View Project</span>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <a href="#contact" class="btn btn-ghost">Commission Similar Work</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT SECTION
+         ========================================================= -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="mono-label">05 &mdash; Collaboration</span>
+          <h2 class="section-title">Let&rsquo;s Create Something <span class="serif-italic">Unforgettable</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Column -->
+          <div class="contact-info reveal-up">
+            <p class="contact-lead">
+              Available for creative collaborations, custom poster commissions, cinematic photo editing, social media visuals, and AI-assisted art direction.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card glass-card">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 6.5 12 13l8-6.5"/></svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="mono-label">Email</span>
+                  <a href="mailto:hello@musthafax.studio">hello@musthafax.studio</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="hello@musthafax.studio" aria-label="Copy email address">Copy</button>
+              </div>
+
+              <div class="contact-card glass-card">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none"/></svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="mono-label">Instagram</span>
+                  <a href="https://instagram.com/musthafax.visuals" target="_blank" rel="noopener noreferrer">@musthafax.visuals</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="@musthafax.visuals" aria-label="Copy Instagram handle">Copy</button>
+              </div>
+
+              <div class="contact-card glass-card">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.5 11.8A8.5 8.5 0 0 1 7.8 19.2L3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 20.5 11.8Z"/></svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="mono-label">WhatsApp</span>
+                  <a href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer">+91 98000 00000</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="+91 98000 00000" aria-label="Copy WhatsApp number">Copy</button>
+              </div>
+
+              <div class="contact-card glass-card">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-6.5-5.6-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.2"/></svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="mono-label">Location</span>
+                  <span>Kerala, India</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="contact-form-wrap glass-card reveal-up" style="--delay: 0.12s">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="name">Your Name</label>
+                  <input type="text" id="name" name="name" placeholder="e.g. Arjun Menon" required />
+                </div>
+                <div class="field">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="project-type">Project Category</label>
+                <select id="project-type" name="projectType">
+                  <option value="Cinematic Photo Edits">Cinematic Photo Edits</option>
+                  <option value="Dark Classy Portrait Edits">Dark Classy Portrait Edits</option>
+                  <option value="Football Poster Design">Football / World Cup Poster Design</option>
+                  <option value="Double Exposure Posters">Double Exposure Posters</option>
+                  <option value="Instagram DP Designs">Instagram DP Designs</option>
+                  <option value="Creative AI Image Projects">Creative AI Image Projects</option>
+                  <option value="Social Media Posters">Social Media Posters</option>
+                  <option value="Other Creative Visuals">Other Creative Visuals</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="message">Project Details</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your visual idea, mood, or deadline..." required></textarea>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn-primary btn-full">
+                  <span>Send Message</span>
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M2 8h12M14 8l-4-4M14 8l-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Musthafa <em>X</em></span>
+        <p class="footer-credit">Designed with creativity by Musthafa X</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://instagram.com/musthafax.visuals" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://wa.me/919800000000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:hello@musthafax.studio">Email</a>
+        <a href="#top">Back to Top &uarr;</a>
+      </div>
+
+      <p class="footer-copy">&copy; <span id="year">2026</span> Muhammed Musthafa (Musthafa X). Kerala, India. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PROJECT LIGHTBOX MODAL
+       ========================================================= -->
+  <div class="modal" id="project-lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog lightbox-dialog glass-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close lightbox">&times;</button>
+      <div class="lightbox-grid">
+        <div class="lightbox-media">
+          <img id="lightbox-img" src="" alt="" />
+        </div>
+        <div class="lightbox-details">
+          <span class="mono-label" id="lightbox-cat">Category</span>
+          <h3 id="lightbox-title">Project Title</h3>
+          <p id="lightbox-desc"></p>
+          <div class="lightbox-tools">
+            <span class="mono-label">Disciplines</span>
+            <p id="lightbox-tools"></p>
+          </div>
+          <div class="lightbox-nav">
+            <button class="btn btn-ghost btn-sm" id="lightbox-prev" type="button">&larr; Previous</button>
+            <button class="btn btn-ghost btn-sm" id="lightbox-next" type="button">Next &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FEATURED CASE STUDY MODAL
+       ========================================================= -->
+  <div class="modal" id="featured-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="featured-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog featured-modal-dialog glass-card">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close case study">&times;</button>
+      <div class="featured-modal-hero">
+        <img src="assets/images/featured-project.jpg" alt="Monsoon Noir &amp; Architectural Solitude full view" />
+      </div>
+      <div class="featured-modal-content">
+        <span class="mono-label">Case Study &bull; Spotlight Work</span>
+        <h3 id="featured-modal-title">Monsoon Noir &amp; Architectural Solitude</h3>
+        <div class="featured-modal-cols">
+          <div>
+            <h4>Concept &amp; Mood</h4>
+            <p>
+              Inspired by monsoon twilight across Kerala&rsquo;s coastal stone and brutalist architecture, this artwork merges monumental concrete geometry with calm nocturnal water reflections.
+            </p>
+          </div>
+          <div>
+            <h4>Grading &amp; Composition</h4>
+            <p>
+              Deep charcoal blacks anchor the lower frame while volumetric sage-mist and warm champagne highlights guide the viewer&rsquo;s eye through the central light shaft.
+            </p>
+          </div>
+        </div>
+        <div class="featured-modal-footer">
+          <span class="mono-label">By Muhammed Musthafa (Musthafa X)</span>
+          <a href="#contact" class="btn btn-primary btn-sm" data-close-modal>Discuss a Project</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

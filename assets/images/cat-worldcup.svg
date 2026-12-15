@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="arenaBg" cx="50%" cy="22%" r="75%">
+      <stop offset="0%" stop-color="#2D2B22" />
+      <stop offset="45%" stop-color="#131412" />
+      <stop offset="100%" stop-color="#080908" />
+    </radialGradient>
+    <linearGradient id="floodLeft" x1="120" y1="40" x2="460" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3EFEA" stop-opacity="0.48" />
+      <stop offset="65%" stop-color="#D0BC95" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#D0BC95" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="floodRight" x1="680" y1="40" x2="340" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5BA7A" stop-opacity="0.42" />
+      <stop offset="65%" stop-color="#A5BA7A" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#A5BA7A" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="goldTrophy" x1="400" y1="260" x2="400" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3DFB1" />
+      <stop offset="45%" stop-color="#C9A86A" />
+      <stop offset="100%" stop-color="#3E321E" />
+    </linearGradient>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.06 0" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#arenaBg)" />
+
+  <!-- Stadium Floodlight Cones -->
+  <polygon points="95,40 165,40 535,880 285,880" fill="url(#floodLeft)" />
+  <polygon points="705,40 635,40 265,880 515,880" fill="url(#floodRight)" />
+
+  <!-- Stadium Arc Tiers -->
+  <path d="M40 780Q400 660 760 780" stroke="#F3EFEA" stroke-opacity="0.12" stroke-width="1.5" />
+  <path d="M40 830Q400 710 760 830" stroke="#F3EFEA" stroke-opacity="0.08" stroke-width="1.5" />
+  <circle cx="400" cy="460" r="245" stroke="#D0BC95" stroke-opacity="0.2" stroke-width="1.2" />
+  <circle cx="400" cy="460" r="195" stroke="#A5BA7A" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="3 7" />
+
+  <!-- Abstract Championship Trophy Silhouette -->
+  <path d="M400 265C448 265 480 302 476 346C472 390 444 435 426 485C416 514 422 575 436 625L458 670H342L364 625C378 575 384 514 374 485C356 435 328 390 324 346C320 302 352 265 400 265Z" fill="url(#goldTrophy)" />
+  <rect x="330" y="676" width="140" height="24" rx="4" fill="#D0BC95" fill-opacity="0.7" />
+  <rect x="312" y="706" width="176" height="34" rx="5" fill="#1C1E1B" stroke="#D0BC95" stroke-opacity="0.45" />
+
+  <!-- Kinetic Gold Particles -->
+  <circle cx="245" cy="360" r="3" fill="#F3DFB1" opacity="0.8" />
+  <circle cx="555" cy="390" r="2.5" fill="#A5BA7A" opacity="0.8" />
+  <circle cx="290" cy="520" r="2" fill="#F3DFB1" opacity="0.6" />
+  <circle cx="520" cy="510" r="3.5" fill="#F3DFB1" opacity="0.7" />
+  <circle cx="360" cy="215" r="2" fill="#DFC2CA" opacity="0.7" />
+
+  <!-- Poster Framing Lines -->
+  <rect x="36" y="36" width="728" height="928" stroke="#F3EFEA" stroke-opacity="0.12" stroke-width="1" />
+  <rect width="800" height="1000" filter="url(#grain)" />
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="55%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#272D25" />
+      <stop offset="48%" stop-color="#141614" />
+      <stop offset="100%" stop-color="#090A09" />
+    </radialGradient>
+    <radialGradient id="sageRim" cx="72%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#A5BA7A" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#A5BA7A" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#A5BA7A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blushRim" cx="26%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#DFC2CA" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#DFC2CA" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rimStroke" x1="250" y1="180" x2="590" y2="850" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3EFEA" stop-opacity="0.85" />
+      <stop offset="42%" stop-color="#A5BA7A" stop-opacity="0.7" />
+      <stop offset="78%" stop-color="#DFC2CA" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#F3EFEA" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="coatFill" x1="400" y1="480" x2="400" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D201C" />
+      <stop offset="100%" stop-color="#0B0C0B" />
+    </linearGradient>
+    <linearGradient id="faceShade" x1="460" y1="220" x2="310" y2="470" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2A2D28" />
+      <stop offset="55%" stop-color="#151715" />
+      <stop offset="100%" stop-color="#0B0C0B" />
+    </linearGradient>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" result="noise" />
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.055 0" />
+    </filter>
+  </defs>
+
+  <!-- Studio Backdrop -->
+  <rect width="800" height="1000" fill="url(#bgGlow)" />
+  <rect width="800" height="1000" fill="url(#sageRim)" />
+  <rect width="800" height="1000" fill="url(#blushRim)" />
+
+  <!-- Subtle Studio Backdrop Halo Circle & Framing Marks -->
+  <circle cx="400" cy="400" r="275" stroke="#F3EFEA" stroke-opacity="0.06" stroke-width="1" />
+  <circle cx="400" cy="400" r="220" stroke="#A5BA7A" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 8" />
+  <path d="M56 76V56H76M744 76V56H724M56 924V944H76M744 924V944H724" stroke="#F3EFEA" stroke-opacity="0.22" stroke-width="1.5" />
+
+  <!-- Editorial Background Watermark Mark -->
+  <path d="M620 155C626 177 643 194 665 200C643 206 626 223 620 245C614 223 597 206 575 200C597 194 614 177 620 155Z" fill="#A5BA7A" fill-opacity="0.22" />
+
+  <!-- Sculpted Chiaroscuro Creative Director Portrait Silhouette -->
+  <!-- Shoulders & Minimal Turtleneck / Overshirt -->
+  <path d="M105 1000C125 815 190 685 315 628L340 538H456L486 628C612 685 675 815 695 1000H105Z" fill="url(#coatFill)" />
+  <!-- Turtleneck Collar -->
+  <path d="M335 552C358 566 442 566 462 552L472 624C435 645 365 645 326 624L335 552Z" fill="#121412" stroke="#F3EFEA" stroke-opacity="0.14" stroke-width="1.2" />
+  <!-- Overshirt Lapel Lines -->
+  <path d="M312 630L376 795V1000M488 630L424 795V1000" stroke="#F3EFEA" stroke-opacity="0.12" stroke-width="1.5" />
+
+  <!-- Neck & Sculpted Three-Quarter Profile Head -->
+  <path d="M342 480L338 562C368 580 432 580 456 562L450 475Z" fill="#141614" />
+  <!-- Head & Jawline -->
+  <path d="M402 225C472 225 515 276 516 346C517 372 528 386 529 398C530 407 517 413 513 420C510 426 517 434 514 441C511 448 504 452 505 460C506 472 498 494 472 502C438 512 385 504 352 478C322 454 308 408 308 354C308 272 346 225 402 225Z" fill="url(#faceShade)" />
+  <!-- Styled Hair Silhouette -->
+  <path d="M304 366C295 310 315 245 365 215C405 190 468 196 502 232C524 256 528 292 520 318C502 288 468 270 424 272C374 275 344 316 338 370C325 368 313 368 304 366Z" fill="#0D0E0D" />
+
+  <!-- Signature Razor Rim Light along Profile & Shoulder -->
+  <path d="M406 205C458 205 496 228 514 268C522 292 518 320 516 346C517 372 528 386 529 398C530 407 517 413 513 420C511 426 516 434 514 441C511 448 504 452 505 460C506 472 498 494 472 502" stroke="url(#rimStroke)" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M486 628C608 684 670 810 691 992" stroke="url(#rimStroke)" stroke-width="2" stroke-linecap="round" />
+  <path d="M109 992C128 818 188 692 308 632" stroke="#DFC2CA" stroke-opacity="0.28" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Subtle Camera Viewfinder Reticle & Editorial Coordinates -->
+  <g opacity="0.45" stroke="#F3EFEA" stroke-width="1">
+    <path d="M390 365H410M400 355V375" />
+    <circle cx="400" cy="365" r="22" stroke-opacity="0.35" />
+  </g>
+  <text x="72" y="905" fill="#F3EFEA" fill-opacity="0.42" font-family="monospace" font-size="15" letter-spacing="3">PORTRAIT STUDY // MUSTHAFA X</text>
+  <text x="72" y="100" fill="#A5BA7A" fill-opacity="0.65" font-family="monospace" font-size="14" letter-spacing="3">85MM F/1.4 &#8226; KERALA STUDIO</text>
+
+  <!-- Film Grain -->
+  <rect width="800" height="1000" filter="url(#grain)" />
+</svg>

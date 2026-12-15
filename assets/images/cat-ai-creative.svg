@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="aiSky" x1="400" y1="0" x2="400" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0D0B" />
+      <stop offset="55%" stop-color="#1A2119" />
+      <stop offset="100%" stop-color="#111311" />
+    </linearGradient>
+    <radialGradient id="aiAurora" cx="52%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#A5BA7A" stop-opacity="0.45" />
+      <stop offset="55%" stop-color="#DFC2CA" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#0B0C0B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="monolith" x1="300" y1="180" x2="510" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B302A" />
+      <stop offset="48%" stop-color="#121412" />
+      <stop offset="100%" stop-color="#070807" />
+    </linearGradient>
+    <linearGradient id="water" x1="400" y1="670" x2="400" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#181C18" />
+      <stop offset="100%" stop-color="#060706" />
+    </linearGradient>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.055 0" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="670" fill="url(#aiSky)" />
+  <rect width="800" height="670" fill="url(#aiAurora)" />
+  <rect y="670" width="800" height="330" fill="url(#water)" />
+
+  <!-- Glowing Orbital Halo -->
+  <ellipse cx="400" cy="400" rx="235" ry="235" stroke="#DFC2CA" stroke-opacity="0.32" stroke-width="1.5" />
+  <ellipse cx="400" cy="400" rx="185" ry="185" stroke="#A5BA7A" stroke-opacity="0.45" stroke-width="2" />
+
+  <!-- Floating Obsidian Glass Monolith -->
+  <polygon points="400,145 505,245 485,610 315,610 295,245" fill="url(#monolith)" stroke="#F3EFEA" stroke-opacity="0.28" stroke-width="1.5" />
+  <polygon points="400,145 505,245 485,610 400,610" fill="#F3EFEA" fill-opacity="0.04" />
+  <line x1="400" y1="145" x2="400" y2="610" stroke="#A5BA7A" stroke-opacity="0.48" stroke-width="1.5" />
+
+  <!-- Botanical / Generative Ring Cutout -->
+  <path d="M400 305C416 360 456 400 510 416C456 432 416 472 400 526C384 472 344 432 290 416C344 400 384 360 400 305Z" fill="#DFC2CA" fill-opacity="0.22" stroke="#F3EFEA" stroke-opacity="0.42" stroke-width="1.2" />
+
+  <!-- Water Horizon & Reflections -->
+  <line x1="0" y1="670" x2="800" y2="670" stroke="#A5BA7A" stroke-opacity="0.35" stroke-width="1.5" />
+  <polygon points="315,672 485,672 465,930 335,930" fill="#A5BA7A" fill-opacity="0.08" />
+  <line x1="230" y1="720" x2="570" y2="720" stroke="#F3EFEA" stroke-opacity="0.16" stroke-width="1" />
+  <line x1="280" y1="760" x2="520" y2="760" stroke="#DFC2CA" stroke-opacity="0.14" stroke-width="1" />
+  <line x1="330" y1="805" x2="470" y2="805" stroke="#A5BA7A" stroke-opacity="0.18" stroke-width="1" />
+
+  <rect width="800" height="1000" filter="url(#grain)" />
+</svg>

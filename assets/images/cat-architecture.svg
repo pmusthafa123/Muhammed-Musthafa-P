@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="archSky" x1="400" y1="0" x2="400" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171C1B" />
+      <stop offset="52%" stop-color="#111312" />
+      <stop offset="100%" stop-color="#080908" />
+    </linearGradient>
+    <linearGradient id="sunShaft" x1="110" y1="60" x2="620" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3EFEA" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#A5BA7A" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#A5BA7A" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="concreteLeft" x1="80" y1="160" x2="460" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D302D" />
+      <stop offset="100%" stop-color="#141614" />
+    </linearGradient>
+    <linearGradient id="concreteDark" x1="420" y1="180" x2="720" y2="920" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1C1F1C" />
+      <stop offset="100%" stop-color="#0B0C0B" />
+    </linearGradient>
+    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.06 0" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#archSky)" />
+
+  <!-- Brutalist Concrete Planes -->
+  <polygon points="60,180 510,95 510,880 60,940" fill="url(#concreteLeft)" stroke="#F3EFEA" stroke-opacity="0.1" />
+  <polygon points="510,95 740,210 740,940 510,880" fill="url(#concreteDark)" stroke="#F3EFEA" stroke-opacity="0.06" />
+
+  <!-- Architectural Cantilevered Void & Recessed Warm Light -->
+  <polygon points="180,295 450,245 450,645 180,680" fill="#090A09" />
+  <polygon points="210,320 425,280 425,620 210,650" fill="#111311" stroke="#A5BA7A" stroke-opacity="0.22" />
+  <line x1="210" y1="320" x2="425" y2="280" stroke="#D0BC95" stroke-opacity="0.65" stroke-width="3" />
+
+  <!-- Diagonal Volumetric Light Shaft -->
+  <polygon points="0,40 240,40 760,960 440,960" fill="url(#sunShaft)" />
+
+  <!-- Brutalist Floor Plinth & Reflections -->
+  <rect x="0" y="835" width="800" height="165" fill="#0B0C0B" />
+  <line x1="0" y1="835" x2="800" y2="835" stroke="#F3EFEA" stroke-opacity="0.16" stroke-width="1" />
+  <line x1="60" y1="450" x2="510" y2="390" stroke="#F3EFEA" stroke-opacity="0.07" />
+  <line x1="60" y1="740" x2="510" y2="695" stroke="#F3EFEA" stroke-opacity="0.07" />
+
+  <rect width="800" height="1000" filter="url(#grain)" />
+</svg>
